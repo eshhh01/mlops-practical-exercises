@@ -1,0 +1,6 @@
+sample_id,specific_gravity,ph_level,glucose_status,health_status
+U1,1.018,6.0,Negative,Normal
+U2,1.028,5.2,Trace,Borderline
+U3,1.032,,Positive,Abnormal
+U4,1.015,6.5,Negative,Normal
+U5,1.025,5.5,Positive,Abnormal

@@ -1,0 +1,6 @@
+cycle_num,cell_temp_c,voltage_v,internal_res_mohm,thermal_status
+10,34.5,3.72,18.2,Safe
+20,39.8,3.65,21.0,Safe
+30,54.2,3.41,34.5,Warning
+40,,3.58,24.1,Safe
+50,61.0,3.28,41.8,Critical
